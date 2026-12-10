@@ -10,6 +10,8 @@
   },
   "scripts": {
     "dev": "vite",
+    "demo": "msw init demo/public --no-save && vite --mode demo",
+    "screenshots": "msw init demo/public --no-save && node demo/screenshot.mjs",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -39,6 +41,7 @@
     "msw": "^2.15.0",
     "openapi-msw": "^2.1.1",
     "openapi-typescript": "^7.13.0",
+    "playwright-core": "^1.65.2",
     "tailwindcss": "^4.3.5",
     "typescript": "~5.9.3",
     "vite": "^8.3.8",

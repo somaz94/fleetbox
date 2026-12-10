@@ -4,6 +4,8 @@ A web console for containers that run outside Kubernetes: Amazon ECS services an
 
 > **Status**: early releases. The provider layer (ECS, Docker over SSH), the read API, OIDC sign-in with group-to-target roles, the console, restart and scale for operators with an audit log, and findings with Slack notifications are released. Releases are listed on the [releases page](https://github.com/somaz94/fleetbox/releases), and the roadmap is in [docs/DESIGN.md](docs/DESIGN.md#roadmap).
 
+![The dashboard: four targets across ECS and Docker, an unreachable host, a degraded service and open findings by kind](docs/images/dashboard.png)
+
 <br/>
 
 ## Install
@@ -24,6 +26,8 @@ The chart refuses to render without `config.auth.oidc` and `config.server.public
 ## Why
 
 Portainer and its peers manage Docker hosts but not ECS; e1s and the AWS console show ECS but not your Docker hosts; inventory tools such as Steampipe list resources but not what is running inside them. fleetbox joins the two runtimes and adds what neither console gives: image digest drift between environments, deployments stuck short of their desired count, and stop reasons that outlive ECS's own short memory of stopped tasks.
+
+![A degraded ECS service with its three failed stops, exit codes and reasons, the findings that explain them, and the running tasks with their image digests](docs/images/service-detail.png)
 
 <br/>
 
@@ -81,6 +85,8 @@ make help    # every target
 ```
 
 For console work, run the server on loopback and `npm run dev` in `web/`: Vite proxies `/api` and `/auth` to `http://127.0.0.1:8080` (override with `FLEETBOX_URL`).
+
+`npm run demo` in `web/` serves the console with no server, from the synthetic data in `web/demo/`, typed by the API spec. `npm run screenshots` regenerates the images in `docs/images/` from it through the installed Google Chrome, so the README shows that synthetic data, not a live fleet.
 
 No test reaches a real cloud, host or identity provider: providers run against fakes, the SSH transport against an in-process SSH server, sign-in against an in-process OIDC issuer, and the console against MSW handlers typed by the API spec.
 
