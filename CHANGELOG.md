@@ -2,6 +2,42 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.8.0](https://github.com/somaz94/fleetbox/compare/v0.7.2...v0.8.0) (2026-12-29)
+
+### Features
+
+- **helm:** add extraContainers for sidecars ([fd69622](https://github.com/somaz94/fleetbox/commit/fd696227ca7f6c109bce808f06334b8942444bab))
+
+### Bug Fixes
+
+- regenerate the API code with oapi-codegen 2.9.0 ([7827c0b](https://github.com/somaz94/fleetbox/commit/7827c0b36ae95c729d7b8e0beeb02caa6d5a7c1f))
+
+### Documentation
+
+- add console screenshots and a demo mode to regenerate them ([5f9068c](https://github.com/somaz94/fleetbox/commit/5f9068c86f464c9db228fdfed2fa077067447567))
+
+### Builds
+
+- **deps:** bump the go-mod-minor group with 7 updates (#7) ([#7](https://github.com/somaz94/fleetbox/pull/7)) ([3c5d8fc](https://github.com/somaz94/fleetbox/commit/3c5d8fca32db42146eaac0007abdbdf80e9c9390))
+- **deps:** bump the go-mod-minor group with 9 updates (#6) ([#6](https://github.com/somaz94/fleetbox/pull/6)) ([acbdd55](https://github.com/somaz94/fleetbox/commit/acbdd558beb1d4c5aa47e1dd63a5c908fc2c10af))
+- **deps:** bump the go-mod-minor group with 10 updates (#5) ([#5](https://github.com/somaz94/fleetbox/pull/5)) ([9a43cce](https://github.com/somaz94/fleetbox/commit/9a43cce9f679cf223b4e992c8bd204167a91ac4a))
+- **deps:** bump the go-mod-minor group with 6 updates (#4) ([#4](https://github.com/somaz94/fleetbox/pull/4)) ([e7af6db](https://github.com/somaz94/fleetbox/commit/e7af6db1ee9bf4ec035077181c84864476fd2dc3))
+- **deps:** bump the go-mod-minor group with 6 updates (#3) ([#3](https://github.com/somaz94/fleetbox/pull/3)) ([dd3643b](https://github.com/somaz94/fleetbox/commit/dd3643b4be01b66b44f4adae81ce528d97398040))
+
+### Continuous Integration
+
+- use the shared dependabot auto-merge workflow ([3ef1b43](https://github.com/somaz94/fleetbox/commit/3ef1b432d0df5fbf011878a2572a2181ff781458))
+
+### Chores
+
+- bump version to v0.8.0 ([a1f9ce9](https://github.com/somaz94/fleetbox/commit/a1f9ce963907bbb04cb463b38b9bc6fb9617b9fa))
+
+### Contributors
+
+- somaz
+
+<br/>
+
 ## [v0.7.2](https://github.com/somaz94/fleetbox/compare/v0.7.1...v0.7.2) (2026-11-16)
 
 ### Bug Fixes
