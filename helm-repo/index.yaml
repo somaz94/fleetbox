@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   fleetbox:
   - apiVersion: v2
+    appVersion: v0.8.0
+    created: "2026-12-29T03:54:56.94211993Z"
+    description: Web console for containers outside Kubernetes, ECS services and Docker
+      hosts in one view
+    digest: f935f79dd3a2cd78f9ffac3aacc1fca94d69230fed326184a53a11f117368cce
+    home: https://github.com/somaz94/fleetbox
+    keywords:
+    - ecs
+    - docker
+    - console
+    - containers
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: somaz94
+      url: https://github.com/somaz94
+    name: fleetbox
+    sources:
+    - https://github.com/somaz94/fleetbox
+    type: application
+    urls:
+    - https://somaz94.github.io/fleetbox/helm-repo/fleetbox-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v2
     appVersion: v0.7.2
     created: "2026-11-16T03:59:02.323646415Z"
     description: Web console for containers outside Kubernetes, ECS services and Docker
@@ -208,4 +231,4 @@ entries:
     urls:
     - https://somaz94.github.io/fleetbox/helm-repo/fleetbox-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-16T03:59:02.323088478Z"
+generated: "2026-12-29T03:54:56.941546123Z"
