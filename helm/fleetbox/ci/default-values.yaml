@@ -64,3 +64,7 @@ httpRoute:
     - name: gateway
       namespace: gateway-system
   hostnames: [fleetbox.example.com]
+extraContainers:
+  - name: sidecar
+    image: registry.example.com/sidecar:1.0.0
+    args: [serve]

@@ -108,6 +108,9 @@ aws:
 extraEnv: []
 extraVolumes: []
 extraVolumeMounts: []
+# Sidecars, e.g. the IAM Roles Anywhere signing helper serving AWS credentials
+# on 127.0.0.1 (point AWS_EC2_METADATA_SERVICE_ENDPOINT at it in extraEnv).
+extraContainers: []
 
 serviceAccount:
   create: true
